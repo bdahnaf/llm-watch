@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Watch</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>LLM Watch</h1>
+  <p id="demo" hidden>Sample data, generated for this demo</p>
+  <div class="filters">
+    <label>Application <select id="app"></select></label>
+    <label>Period
+      <select id="hours">
+        <option value="6">Last 6 hours</option>
+        <option value="24" selected>Last 24 hours</option>
+        <option value="168">Last 7 days</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main>
+  <p id="error" role="alert" hidden></p>
+  <section aria-labelledby="h-inc"><h2 id="h-inc">Incidents</h2><div id="incidents"></div></section>
+  <section aria-labelledby="h-kpi"><h2 id="h-kpi">Health</h2><dl id="kpis"></dl></section>
+  <section aria-labelledby="h-trend"><h2 id="h-trend">Trends</h2><div id="charts"></div>
+    <details><summary>Show the numbers as a table</summary><div id="table" tabindex="0"></div></details>
+  </section>
+</main>
+<footer><a href="https://github.com/bdahnaf/llm-watch">Source code on GitHub</a></footer>
+<div id="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
